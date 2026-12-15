@@ -1,5 +1,11 @@
 # Release notes
 
+## 0.2.11
+
+- Update bundled FlatBuffers to 26.12.11 and Protobuf to 7.37.0. The offline test requirements use the same SHA-256 pins as the Linux AMD64 and ARM64 bundles.
+
+[Changes from 0.2.10](https://github.com/Flow-Steward/ext-image-processing/compare/v0.2.10...v0.2.11)
+
 ## 0.2.10
 
 - Update the bundled and CI-tested `packaging` wheel to 26.4 on Linux amd64 and arm64. Both targets use the official [PyPI wheel](https://pypi.org/project/packaging/26.4/) with its SHA-256 pin.
