@@ -1,5 +1,9 @@
 # Release notes
 
+## 0.2.12
+
+- Update the bundled Protobuf wheels to 7.37.1 for Linux AMD64 and ARM64, with matching offline test and runtime hashes.
+
 ## 0.2.11
 
 - Update bundled FlatBuffers to 26.12.11 and Protobuf to 7.37.0. The offline test requirements use the same SHA-256 pins as the Linux AMD64 and ARM64 bundles.
