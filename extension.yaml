@@ -2,7 +2,7 @@ manifest_version: 2
 lifecycle: {data_schema_version: 1, data_migrations: []}
 extension_id: com.image.processing
 kind: tool_provider
-version: 0.2.11
+version: 0.2.12
 display_name: Image Processing
 description: |-
   Prepare product images, consistent catalog canvases and foreground cutouts locally with Image Processing. Check Image Size reads an image artifact and returns its dimensions with flags indicating whether resizing or padding is needed. Use those outputs to branch a workflow before creating a new image.
@@ -67,7 +67,7 @@ python_requirements:
     version: 13.0.0
     hashes: ["sha256:8bf295fe459343bc6093c8e5e0df60bfa189e0fcb775a22e2c2488fdeccc6c0d", "sha256:42d63be3af4f9b951b199b0a9d23365d37ab14687e6d77b74940432c8515c4ca"]
   - name: protobuf
-    version: "7.37.0"
+    version: "7.37.1"
     hashes:
-    - sha256:368db08a4a6eacc7e49aef867bda17fb7c41cf1e96acab55dd199647717a5a9c
-    - sha256:b711b8fea9ed92527a2239b1fc22b6f70a05ef1d58ff602d4698e35f10b271c7
+    - sha256:c494ba8431716cae99d878cf5c7bacb778e4037b0da3c9b060e93e799705801b
+    - sha256:bd78ca54d30a0569dafd4230d20891906145c06a98343e83bf71b186fca81417
