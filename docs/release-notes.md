@@ -1,5 +1,9 @@
 # Release notes
 
+## 0.2.13
+
+- Bundle Pillow 13.0.0.post1+flowsteward.1 with the upstream fix for CVE-2026-137940 on Linux AMD64 and ARM64. The backport rebuilds the affected native module and preserves the official wheel's other modules and bundled codec libraries.
+
 ## 0.2.12
 
 - Update the bundled Protobuf wheels to 7.37.1 for Linux AMD64 and ARM64, with matching offline test and runtime hashes.
