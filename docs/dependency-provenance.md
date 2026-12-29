@@ -68,20 +68,20 @@ remove `ACLExecutionProvider`; this extension explicitly requests only
 `CPUExecutionProvider`. The bundled U2-NetP checksum, CPU thread limits, input
 security limits and public image-operation contracts remain unchanged.
 
-## NumPy 2.5.5
+## NumPy 2.6.0
 
 The CPython 3.12 Linux wheels are unmodified official NumPy distributions from
-[versioned PyPI metadata](https://pypi.org/pypi/numpy/2.5.5/json). The bundled
+[versioned PyPI metadata](https://pypi.org/pypi/numpy/2.6.0/json). The bundled
 manifest and offline test requirements pin their SHA-256 values.
 [`numpy-wheel-provenance.json`](numpy-wheel-provenance.json) records their
 immutable download URLs and upstream SHA-256 values.
 
 | Target | Wheel SHA-256 |
 | --- | --- |
-| Linux arm64 | `a0750f2156d53446caca85663d0b65d67214e1664b9050454a731ea1418d176a` |
-| Linux amd64 | `704d819265e5d1064d932968e9ee85fff2103ccc78c05b878c06943ba27b8507` |
+| Linux arm64 | `15da4b65ce6dec765761d0c82586a3af717ea968b87b7bc7c1e86652245508e4` |
+| Linux amd64 | `9c1737987e8ec612b39a357447e3a6a4d5dbb385b05aa234ea913b2dacd3ecf4` |
 
-Both retain their upstream license and bundled-library notices in `numpy-2.5.5.dist-info/licenses/`.
+Both retain their upstream license and bundled-library notices in `numpy-2.6.0.dist-info/licenses/`.
 CI installs the shipped wheels offline with hashes and runs the existing image
 operations, real CPU inference, security and contract tests on native Linux
 amd64 and arm64 runners.
