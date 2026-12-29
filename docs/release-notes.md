@@ -1,5 +1,9 @@
 # Release notes
 
+## 0.2.14
+
+- Update NumPy to 2.6.0 in both Linux runtime packages and repeat the existing package and test checks.
+
 ## 0.2.13
 
 - Bundle Pillow 13.0.0.post1+flowsteward.1 with the upstream fix for CVE-2026-137940 on Linux AMD64 and ARM64. The backport rebuilds the affected native module and preserves the official wheel's other modules and bundled codec libraries.
